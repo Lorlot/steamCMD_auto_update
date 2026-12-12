@@ -23,7 +23,9 @@ WAIT=**
 #APP Setting
 
 APP_ID=******
+
 INSTALL_DIR="/home/******"
+
 STEAMCMD="/usr/games/steamcmd"
 
 > 利用するバージョンです、ベータ版や、特定のバージョンの指定を行なう場合は変更して下さい。
