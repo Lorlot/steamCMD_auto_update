@@ -1,13 +1,13 @@
 # steamCMD_auto_update
 cron で実行する場合、パーミッション設定で実行ユーザーに「このスクリプトの実行許可」を必ず付与して下さい。
 
-# ---- Sudo User Password ----------------------------------------------------
+# Sudo User Password 
 > sudo 権限が必要な場合、この項目でユーザーパスワードを提示しておく必要があります。
 > 必要ない場合は、コメントアウトしてください。
 
 PASSWORD=******
 echo $PASSWORD | sudo -S ls
-# ---- Configuration (edit these values) -------------------------------------
+# Configuration (edit these values) 
 > Service化している事を前提としていますので、この項目にはサービス名を入力して下さい。
 #Service_Name
 service_name="******.service"
